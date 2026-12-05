@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en-US" class="no-js">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="icon" type="image/png" sizes="32x32" href="upload/favicon-32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="upload/favicon-16.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="upload/apple-touch-icon.png">
+    
+	<title>The Second Chance</title>
+
+    <link rel="stylesheet" href="css/common-skeleton.min.css?" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/tooltip.min.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/font-awesome.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/elegant-font.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/page-builder.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="plugins/revslider/public/assets/css/rs6.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/style-core.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="css/kingster-style-custom.css" type="text/css" media="all" />
+
+    <link
+        rel="stylesheet"
+        id="gdlr-core-google-font-css"
+        href="https://fonts.googleapis.com/css?family=Jost%3A100%2C200%2C300%2Cregular%2C500%2C600%2C700%2C800%2C900%2C100italic%2C200italic%2C300italic%2Citalic%2C500italic%2C600italic%2C700italic%2C800italic%2C900italic%7CMontserrat%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2Cregular%2Citalic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&amp;subset=cyrillic%2Clatin%2Clatin-ext%2Ccyrillic-ext%2Cvietnamese&amp;ver=5.5.1"
+        type="text/css"
+        media="all"
+    />
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet" property="stylesheet" media="all" type="text/css">
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+</head>
+	
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const currentPage = window.location.pathname.split("/").pop() || "thideer.html";
+
+  // Select BOTH desktop and mobile menus
+  const menuLinks = document.querySelectorAll(
+    ".sf-menu li, .m-menu li"
+  );
+
+  menuLinks.forEach(li => {
+    const link = li.querySelector("a");
+    if (!link) return;
+
+    const href = link.getAttribute("href");
+
+    // Normalize
+    if (!href || href === "#") return;
+
+    if (href === currentPage) {
+      li.classList.add("current-menu-item");
+
+      // Also highlight parent if dropdown (future-proof)
+      let parent = li.parentElement.closest("li");
+      if (parent) {
+        parent.classList.add("current-menu-item");
+      }
+    } else {
+      li.classList.remove("current-menu-item");
+    }
+  });
+});
+</script>
+	
+<body class="home page-template-default page page-id-6208 gdlr-core-body tribe-no-js kingster-body kingster-body-front kingster-full kingster-with-sticky-navigation kingster-sticky-navigation-no-logo kingster-blockquote-style-1 gdlr-core-link-to-lightbox" >
+	<div class="kingster-mobile-header-wrap">
+        <div class="kingster-mobile-header kingster-header-background kingster-style-slide kingster-sticky-mobile-navigation" id="kingster-mobile-header">
+            <div class="kingster-mobile-header-container kingster-container clearfix">
+                <div class="kingster-logo kingster-item-pdlr kingster-mobile-logo-center">
+                    <div class="kingster-logo-inner">
+                        <a class="" href="index.html"><img src="upload/logo-HP.png" alt="" width="200" height="200" title="logo HP" /></a>
+                    </div>
+                </div>
+                <div class="kingster-mobile-menu-left">
+                    <div class="kingster-mobile-menu">
+                        <a class="kingster-mm-menu-button kingster-mobile-menu-button kingster-mobile-button-hamburger" href="#kingster-mobile-menu"><span></span></a>
+                        <div class="kingster-mm-menu-wrap kingster-navigation-font" id="kingster-mobile-menu" data-slide="right">
+                            <ul id="menu-main-navigation" class="m-menu">
+                                <li class="menu-item"> <a href="index.html">Home</a></li>
+                                <li class="menu-item"><a href="about-us.html">About</a></li>
+                                <li class="menu-item"><a href="mission.html">Mission</a></li>
+                                <li class="menu-item menu-item-has-children "><a href="initiatives.html">Initiatives</a>
+								<ul class="sub-menu">
+									<li class="menu-item"><a href="after-school.html">Learning Centers</a></li>
+									<li class="menu-item"><a href="completion.html">School Completion Initiative</a></li>
+									<li class="menu-item"><a href="scholarship.html">Scholarship Preparation Initiative</a></li>
+									</ul>
+								</li>
+                                <li class="menu-item"><a href="involve.html">Get Involved</a></li>
+                                <li class="menu-item menu-item-has-children ">
+                                    <a href="#">Stories</a>
+                                    <ul class="sub-menu">
+                                        <li class="menu-item"><a href="polivakkam.html">Polivakkam</a></li>
+										<li class="menu-item"><a href="thideer.html">Thideer Nagar</a></li>
+										<li class="menu-item"><a href="vysarpadi.html">Vysarpadi</a></li>
+										<li class="menu-item"><a href="second_chance.html">The Second Chance</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="kingster-body-outer-wrapper">
+        <div class="kingster-body-wrapper clearfix kingster-with-transparent-header kingster-with-frame">
+            <div class="kingster-header-background-transparent">
+                <div class="kingster-top-bar">
+                    <div class="kingster-top-bar-background"></div>
+                    <div class="kingster-top-bar-container kingster-container">
+                        <div class="kingster-top-bar-container-inner clearfix">
+                            <div class="kingster-top-bar-left kingster-item-pdlr">
+                                <!--<a href="#" style="margin-right: 30px;">Curriculum</a>-->
+                            </div>
+                            <div class="kingster-top-bar-right kingster-item-pdlr">
+                                <div class="kingster-top-bar-right-social">
+                                    <a href="#" target="_blank" class="kingster-top-bar-social-icon" title="facebook"><i class="fa fa-facebook"></i></a>
+                                    <a href="#" target="_blank" class="kingster-top-bar-social-icon" title="twitter"><i class="fa fa-twitter"></i></a>
+                                    <a href="#" target="_blank" class="kingster-top-bar-social-icon" title="instagram"><i class="fa fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <header class="kingster-header-wrap kingster-header-style-plain kingster-style-splitted-menu kingster-sticky-navigation kingster-style-slide clearfix" data-navigation-offset="75px">
+                    <div class="kingster-header-background"></div>
+                    <div class="kingster-header-container kingster-container">
+                        <div class="kingster-header-container-inner clearfix">
+                            <div class="kingster-navigation kingster-item-pdlr clearfix">
+                                <div class="kingster-main-menu" id="kingster-main-menu">
+                                    <ul id="menu-main-navigation-1" class="sf-menu">
+                                        <li class="menu-item menu-item-home current-menu-item page_item page-item-6208 current_page_item  kingster-normal-menu"><a href="index.html">Home</a></li>
+                                        <li class="menu-item kingster-normal-menu"><a href="about-us.html" class="sf-with-ul-pre">About</a></li>
+                                        <li class="menu-item kingster-mega-menu"><a href="mission.html" class="sf-with-ul-pre">Mission</a></li>
+                                        <li class="kingster-center-nav-menu-item">
+                                            <div class="kingster-logo kingster-item-pdlr">
+                                                <div class="kingster-logo-inner">
+                                                    <a class="" href="index.html"><img src="upload/logo-HP.png" alt="" width="200" height="200" title="logo HP" /></a>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="menu-item menu-item-has-children kingster-normal-menu"><a href="#" class="sf-with-ul-pre">Initiatives</a>
+										<ul class="sub-menu">
+											<li class="menu-item"><a href="after-school.html">Learning Centres</a></li>
+											<li class="menu-item"><a href="completion.html">School Completion Initiative</a></li>
+											<li class="menu-item"><a href="scholarship.html">Scholarship Preparation Initiatives</a></li>
+											</ul>
+										
+										</li>
+										
+										
+                                        <li class="menu-item kingster-normal-menu"><a href="involve.html" class="sf-with-ul-pre">Get Involved</a></li>
+                                        <li class="menu-item menu-item-has-children  kingster-normal-menu">
+                                            <a href="#.html" class="sf-with-ul-pre">Stories</a>
+                                            <ul class="sub-menu">
+                                                <li class="menu-item"><a href="polivakkam.html">Polivakkam</a></li>
+												<li class="menu-item"><a href="thideer.html">Thideer Nagar</a></li>
+												<li class="menu-item"><a href="vysarpadi.html">Vysarpadi</a></li>
+												<li class="menu-item"><a href="second_chance.html">The Second Chance</a></li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- kingster-navigation -->
+                        </div>
+                        <!-- kingster-header-inner -->
+                    </div>
+                    <!-- kingster-header-container -->
+                </header>
+                <!-- header -->
+            </div>
+
+            
+            <div class="kingster-page-title-wrap kingster-style-custom kingster-left-align" style="background-image: url(upload/stories03.jpg) ;">
+                <div class="kingster-header-transparent-substitute"></div>
+                <div class="kingster-page-title-overlay"></div>
+                <div class="kingster-page-title-top-gradient"></div>
+                <div class="kingster-page-title-bottom-gradient"></div>
+                <div class="kingster-page-title-container kingster-container">
+                    <div class="kingster-page-title-content kingster-item-pdlr" style="padding-top: 400px ;padding-bottom: 60px ;">
+                        <div class="kingster-page-caption" style="font-size: 21px ;font-weight: 400 ;letter-spacing: 0px ;">
+                            The Second Chance
+                        </div>
+                        <h1 class="kingster-page-title" style="font-size: 48px ;font-weight: 700 ;text-transform: none ;letter-spacing: 0px ;color: #ffffff ;">Connecting education, skills and opportunity</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kingster-breadcrumbs">
+                <div class="kingster-breadcrumbs-container kingster-container">
+                    <div class="kingster-breadcrumbs-item kingster-item-pdlr">
+                        <!-- Breadcrumb NavXT 6.5.0 -->
+                        <span property="itemListElement" typeof="ListItem"><a property="item" typeof="WebPage" title="Marek Foundation" href="index.html" class="home"><span property="name">Home</span></a>
+                        <meta property="position" content="1">
+                        </span> &gt; 
+						<span property="itemListElement" typeof="ListItem"><a property="item" typeof="WebPage" title="Stories" href="#" class="home"><span property="name">Stories</span></a>
+                        <meta property="position" content="1">
+                        </span>
+						&gt; <span property="itemListElement" typeof="ListItem"><span property="name" class="post post-page current-item">The Second Chance</span>
+                        <meta property="url" content="#">
+                        <meta property="position" content="3">
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kingster-page-wrapper" id="kingster-page-wrapper">
+                <div class="gdlr-core-page-builder-body">
+                    <div class="gdlr-core-pbf-sidebar-wrapper " style="margin: 0px 0px 30px 0px;">
+                        <div class="gdlr-core-pbf-sidebar-container gdlr-core-line-height-0 clearfix gdlr-core-js gdlr-core-container">
+                            <div class="gdlr-core-pbf-sidebar-content gdlr-core-column-40 gdlr-core-pbf-sidebar-padding gdlr-core-line-height gdlr-core-column-extend-left" style="padding: 35px 0px 20px 0px;">
+                                <div class="gdlr-core-pbf-sidebar-content-inner">
+                                    <div class="gdlr-core-pbf-element">
+                                        <div class="gdlr-core-text-box-item gdlr-core-item-pdlr gdlr-core-item-pdb gdlr-core-left-align">
+                                            <div class="gdlr-core-text-box-item-content" style="font-size: 16px ;text-transform: none ;">
+                                                <p>
+                                                	For many young people from economically disadvantaged communities, not passing their high school examinations can become a significant setback. Without the required school qualifications, their opportunities for further education and employment can be limited.
+                                                </p>
+                                                <p>
+                                                   Many choose to pursue vocational training as a practical route towards employment and financial independence. While these skills provide valuable pathways into the workforce, an incomplete school education can continue to present barriers to career progression, higher earning potential and further learning.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="gdlr-core-pbf-element">
+                                        <div class="gdlr-core-title-item gdlr-core-item-pdb clearfix gdlr-core-left-align gdlr-core-title-item-caption-top gdlr-core-item-pdlr">
+                                            <div class="gdlr-core-title-item-title-wrap clearfix">
+                                                <h3 class="gdlr-core-title-item-title gdlr-core-skin-title " style="font-size: 27px ;font-weight: 600 ;letter-spacing: 0px ;text-transform: none ;">When an unfinished education limits opportunity</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+
+									<div class="gdlr-core-pbf-element">
+                                        <div class="gdlr-core-text-box-item gdlr-core-item-pdlr gdlr-core-item-pdb gdlr-core-left-align">
+                                            <div class="gdlr-core-text-box-item-content" style="font-size: 16px ;text-transform: none ;">
+                                                <p>
+                                                    For students who have not cleared all their high school subjects, returning to formal education can be challenging, particularly when they are already committed to vocational training. Balancing both requires additional time, guidance and encouragement.
+                                                </p>
+                                                <p>
+                                                    Yet, completing high school can make a meaningful difference. It gives young people a stronger educational foundation, broadens their employment prospects and creates opportunities to pursue further qualifications and career growth.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="gdlr-core-pbf-element">
+                                        <div class="gdlr-core-title-item gdlr-core-item-pdb clearfix gdlr-core-left-align gdlr-core-title-item-caption-top gdlr-core-item-pdlr">
+                                            <div class="gdlr-core-title-item-title-wrap clearfix">
+                                                <h3 class="gdlr-core-title-item-title gdlr-core-skin-title " style="font-size: 27px ;font-weight: 600 ;letter-spacing: 0px ;text-transform: none ;">A partnership that creates pathways</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="gdlr-core-pbf-element">
+                                        <div class="gdlr-core-text-box-item gdlr-core-item-pdlr gdlr-core-item-pdb gdlr-core-left-align">
+                                            <div class="gdlr-core-text-box-item-content" style="font-size: 16px ;text-transform: none ;">
+                                                <p>
+                                                    Marek Foundation has partnered with the Inter-Mission Industrial Development Association (IIDA), a nonprofit organisation committed to educating and empowering young people from economically disadvantaged backgrounds.
+                                                </p>
+                                                <p>
+													Through its Skills Academy initiative, IIDA equips young women and men with vocational skills aligned with industry requirements and supports their transition into employment.
+												</p>
+												<p>Together, the organisations bring academic support and vocational training into one integrated pathway. Students attend focused coaching sessions for approximately two hours each afternoon, five days a week. The classes concentrate on the subjects they have yet to clear, helping them prepare for the March board examinations while continuing their vocational programmes.
+												</p>
+												<p>
+												The initiative currently extends its reach through IIDA centres in Aminjikarai and Pallavaram, making this opportunity accessible to students across both locations.
+												</p>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="gdlr-core-pbf-element">
+                                        <div class="gdlr-core-title-item gdlr-core-item-pdb clearfix gdlr-core-left-align gdlr-core-title-item-caption-top gdlr-core-item-pdlr">
+                                            <div class="gdlr-core-title-item-title-wrap clearfix">
+                                                <h3 class="gdlr-core-title-item-title gdlr-core-skin-title " style="font-size: 27px ;font-weight: 600 ;letter-spacing: 0px ;text-transform: none ;">Making a second chance count</h3>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="gdlr-core-pbf-element">
+                                        <div class="gdlr-core-text-box-item gdlr-core-item-pdlr gdlr-core-item-pdb gdlr-core-left-align">
+                                            <div class="gdlr-core-text-box-item-content" style="font-size: 16px ;text-transform: none ;">
+                                                <p>
+                                                    Completing school should not remain an unattainable goal simply because a student did not succeed the first time. With the right guidance, encouragement and opportunity, young people can overcome academic setbacks and take greater control of their futures.
+                                                </p>
+                                                <p>
+													Through the Marek School Completion Program, Marek Foundation is helping students “Make Ends Meet”—bringing together the value of education and vocational skills to open doors to employment, further learning and more sustainable livelihoods.
+												</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="gdlr-core-pbf-sidebar-right gdlr-core-column-extend-right kingster-sidebar-area gdlr-core-column-20 gdlr-core-pbf-sidebar-padding gdlr-core-line-height" style="padding: 35px 0px 30px 0px;">
+                                <div class="gdlr-core-sidebar-item gdlr-core-item-pdlr">
+                                    <div id="text-18" class="widget widget_text kingster-widget">
+                                        <div class="textwidget">
+                                            <div class="gdlr-core-widget-box-shortcode " style="color: #ffffff ;padding: 30px 45px;background-color: #192f59 ;">
+                                                <div class="gdlr-core-widget-box-shortcode-content">
+                                                <p>
+                                                <h3 style="font-size: 20px; color: #fff; margin-bottom: 25px;">Bridging the gap between education and employment</h3></p>
+                                                
+                                                    <span class="gdlr-core-text-box-item-content" style="font-size: 16px ;text-transform: none ;">
+													<p>
+														Guided by our theme, “Make Ends Meet,” Marek Foundation established the Marek School Completion Program to help young people overcome this barrier. The programme encourages and prepares students to reappear for the high school subjects they have not passed, while continuing to develop practical, industry-relevant skills through vocational training.
+
+													</p>
+													<p>
+														Through focused academic coaching, students receive the additional support they need to work towards completing their school education without putting their vocational learning on hold.
+													</p>
+													</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gdlr-core-pbf-wrapper" style="padding: 120px 20px 70px 20px;" data-skin="White Text">
+                        <div class="gdlr-core-pbf-background-wrap" style="background-color: #0a0a0a;">
+                            <div
+                                class="gdlr-core-pbf-background gdlr-core-parallax gdlr-core-js"
+                                style="background-image: url(upload/coming-soon.jpg); background-size: cover; background-position: center;"
+                                data-parallax-speed="0.2">
+							</div>
+                        </div>
+                        <div class="gdlr-core-pbf-wrapper-content gdlr-core-js">
+                            <div class="gdlr-core-pbf-wrapper-container clearfix gdlr-core-container">
+                                <div class="gdlr-core-pbf-element">
+                                    <div class="gdlr-core-gallery-item gdlr-core-item-pdb clearfix gdlr-core-gallery-item-style-slider gdlr-core-item-pdlr">
+                                        <div class="gdlr-core-flexslider flexslider gdlr-core-js-2" data-type="slider" data-effect="default" data-nav="navigation">
+                                            <ul class="slides">
+                                                <li>
+                                                    <div class="gdlr-core-gallery-list gdlr-core-media-image">
+                                                        <a
+                                                            class="gdlr-core-lightgallery gdlr-core-js"
+                                                            href="upload/vysarpadi 01.jpg"
+                                                            data-sub-html="Studying"
+                                                            data-lightbox-group="gdlr-core-img-group-4"
+                                                        >
+                                                            <img src="upload/vysarpadi-01-1500x1000.jpg" alt="" width="1500" height="1000" title="Student" />
+                                                            <span class="gdlr-core-image-overlay gdlr-core-gallery-image-overlay gdlr-core-left-align">
+                                                                <span class="gdlr-core-image-overlay-content">
+                                                                    <span class="gdlr-core-image-overlay-title gdlr-core-title-font">#</span><span class="gdlr-core-image-overlay-caption gdlr-core-info-font">#</span>
+                                                                </span>
+                                                            </span>
+                                                        </a>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <div class="gdlr-core-gallery-list gdlr-core-media-image">
+                                                        <a
+                                                            class="gdlr-core-lightgallery gdlr-core-js"
+                                                            href="upload/vysarpadi 02.jpg"
+                                                            data-sub-html="Subject"
+                                                            data-lightbox-group="gdlr-core-img-group-4"
+                                                        >
+                                                            <img src="upload/vysarpadi-02-1500x1000.jpg" alt="" width="1500" height="1000" title="Mathematic" />
+                                                            <span class="gdlr-core-image-overlay gdlr-core-gallery-image-overlay gdlr-core-left-align">
+                                                                <span class="gdlr-core-image-overlay-content">
+                                                                    <span class="gdlr-core-image-overlay-title gdlr-core-title-font">#</span><span class="gdlr-core-image-overlay-caption gdlr-core-info-font">#</span>
+                                                                </span>
+                                                            </span>
+                                                        </a>
+                                                    </div>
+                                                </li>
+												<li>
+                                                    <div class="gdlr-core-gallery-list gdlr-core-media-image">
+                                                        <a
+                                                            class="gdlr-core-lightgallery gdlr-core-js"
+                                                            href="upload/vysarpadi 03.jpg"
+                                                            data-sub-html="Subject"
+                                                            data-lightbox-group="gdlr-core-img-group-4"
+                                                        >
+                                                            <img src="upload/vysarpadi-03-1500x1000.jpg" alt="" width="1500" height="1000" title="Mathematic" />
+                                                            <span class="gdlr-core-image-overlay gdlr-core-gallery-image-overlay gdlr-core-left-align">
+                                                                <span class="gdlr-core-image-overlay-content">
+                                                                    <span class="gdlr-core-image-overlay-title gdlr-core-title-font">#</span><span class="gdlr-core-image-overlay-caption gdlr-core-info-font">#</span>
+                                                                </span>
+                                                            </span>
+                                                        </a>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                       <footer class="kingster-no-title-divider">
+                <div class="kingster-footer-wrapper">
+                    <div class="kingster-footer-container kingster-container clearfix">
+                        <div class="kingster-footer-column kingster-item-pdlr kingster-column-15">
+                            <div id="text-2" class="widget widget_text kingster-widget">
+                                <div class="textwidget">
+                                    <p>
+                                        <img src="upload/Logo-MF.svg" alt="" width="160" /><br />
+                                        <span class="gdlr-core-space-shortcode" style="margin-top: 0px;"></span><br />
+                                        Muttukadu<br />
+                                        Chinglepet, Kanchipuram, <br />
+										Chennai 603 112.
+                                    </p>
+                                    <p>
+                                        <span style="font-size: 15px; color: #ffffff;">+91 90929 55595</span><br />
+                                        <span class="gdlr-core-space-shortcode" style="margin-top: -20px;"></span><br />
+                                        <a style="font-size: 15px; color: #8dd7e5;" href="#">
+                                            <span class="__cf_email__">info@marekfoundation.org</span>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kingster-footer-column kingster-item-pdlr kingster-column-15">
+                            <div id="gdlr-core-custom-menu-widget-2" class="widget widget_gdlr-core-custom-menu-widget kingster-widget">
+                                <h3 class="kingster-widget-title">Our Programs</h3>
+                                <span class="clear"></span>
+                                <div class="menu-our-campus-container">
+                                    <ul id="menu-our-campus" class="gdlr-core-custom-menu-widget gdlr-core-menu-style-plain">
+                                        <li class="menu-item  kingster-normal-menu"><a href="after-school.html">Marek Learning Centers</a></li>
+										<li class="menu-item  kingster-normal-menu"><a href="completion.html">Marek School Completion Initiative</a></li>
+										<li class="menu-item  kingster-normal-menu"><a href="scholarship.html">Marek Scholarship Preparation Initiative</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kingster-footer-column kingster-item-pdlr kingster-column-15">
+                            <div id="gdlr-core-custom-menu-widget-4" class="widget widget_gdlr-core-custom-menu-widget kingster-widget">
+                                <h3 class="kingster-widget-title">Areas in Focus</h3>
+                                <span class="clear"></span>
+                                <div class="menu-academics-container">
+                                    <ul id="menu-academics" class="gdlr-core-custom-menu-widget gdlr-core-menu-style-plain">
+                                        <li class="menu-item  kingster-normal-menu"><a href="polivakkam.html">Polivakkam</a></li>
+                                        <li class="menu-item  kingster-normal-menu"><a href="thideer.html">Thideer Nagar</a></li>
+										<li class="menu-item  kingster-normal-menu"><a href="vysarpadi.html">Vysarpadi</a></li>
+										<li class="menu-item  kingster-normal-menu"><a href="second_chance.html">The Second Chance</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="kingster-copyright-wrapper">
+                    <div class="kingster-copyright-container kingster-container clearfix">
+                        <div class="kingster-copyright-left kingster-item-pdlr">Copyright All Rights Reserved 2026, Marek Foundation</div>
+                        <div class="kingster-copyright-right kingster-item-pdlr">
+                            <div class="gdlr-core-social-network-item gdlr-core-item-pdb gdlr-core-none-align" style="padding-bottom: 0px;">
+                                <a href="https://www.facebook.com/marek_foundation/" target="_blank" class="gdlr-core-social-network-icon" title="facebook"><i class="fa fa-facebook"></i></a>
+                                <a href="https://www.instagram.com/marek_foundation/" target="_blank" class="gdlr-core-social-network-icon" title="instagram"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+
+
+    <script src="js/jquery/jquery.js" id="jquery-core-js"></script>
+    <script src="js/kingster-learnpress.js" id="kingster-learnpress-js"></script>
+    <script>
+        ( function ( body ) {
+            'use strict';
+            body.className = body.className.replace( /\btribe-no-js\b/, 'tribe-js' );
+        } )( document.body );
+    </script>
+    <script>
+        /* <![CDATA[ */var tribe_l10n_datatables = {"aria":{"sort_ascending":": activate to sort column ascending","sort_descending":": activate to sort column descending"},"length_menu":"Show _MENU_ entries","empty_table":"No data available in table","info":"Showing _START_ to _END_ of _TOTAL_ entries","info_empty":"Showing 0 to 0 of 0 entries","info_filtered":"(filtered from _MAX_ total entries)","zero_records":"No matching records found","search":"Search:","all_selected_text":"All items on this page were selected. ","select_all_link":"Select all pages","clear_selection":"Clear Selection.","pagination":{"all":"All","next":"Next","previous":"Previous"},"select":{"rows":{"0":"","_":": Selected %d rows","1":": Selected 1 row"}},"datepicker":{"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesMin":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Prev","currentText":"Today","closeText":"Done","today":"Today","clear":"Clear"}};/* ]]> */
+    </script>
+    <script src="js/script.js" id="gdlr-core-plugin-js"></script>
+    <script id="gdlr-core-page-builder-js-extra">
+        /* <![CDATA[ */
+        var gdlr_core_pbf = {"admin":"","video":{"width":"640","height":"360"},"ajax_url":"#"};
+        /* ]]> */
+    </script>
+    <script src="js/page-builder.js" id="gdlr-core-page-builder-js"></script>
+    <script src="js/jquery/ui/effect.min.js" id="jquery-effects-core-js"></script>
+    <script id="kingster-script-core-js-extra">
+        /* <![CDATA[ */
+        var kingster_script_core = {"home_url":"index.html"};
+        /* ]]> */
+    </script>
+    <script src="js/script-core.js" id="kingster-script-core-js"></script>
+    <script type="text/javascript" src="js/isotope.js"></script>
+</body>
+</html>
